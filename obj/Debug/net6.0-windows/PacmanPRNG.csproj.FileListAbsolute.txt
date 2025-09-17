@@ -1,0 +1,14 @@
+c:\Users\nicol\Desktop\Universidad\Modelación y Simulación de sistemas\Reto 2\bin\Debug\net6.0-windows\PacmanPRNG.exe
+c:\Users\nicol\Desktop\Universidad\Modelación y Simulación de sistemas\Reto 2\bin\Debug\net6.0-windows\PacmanPRNG.deps.json
+c:\Users\nicol\Desktop\Universidad\Modelación y Simulación de sistemas\Reto 2\bin\Debug\net6.0-windows\PacmanPRNG.runtimeconfig.json
+c:\Users\nicol\Desktop\Universidad\Modelación y Simulación de sistemas\Reto 2\bin\Debug\net6.0-windows\PacmanPRNG.dll
+c:\Users\nicol\Desktop\Universidad\Modelación y Simulación de sistemas\Reto 2\bin\Debug\net6.0-windows\PacmanPRNG.pdb
+c:\Users\nicol\Desktop\Universidad\Modelación y Simulación de sistemas\Reto 2\obj\Debug\net6.0-windows\PacmanPRNG.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\nicol\Desktop\Universidad\Modelación y Simulación de sistemas\Reto 2\obj\Debug\net6.0-windows\PacmanPRNG.AssemblyInfoInputs.cache
+c:\Users\nicol\Desktop\Universidad\Modelación y Simulación de sistemas\Reto 2\obj\Debug\net6.0-windows\PacmanPRNG.AssemblyInfo.cs
+c:\Users\nicol\Desktop\Universidad\Modelación y Simulación de sistemas\Reto 2\obj\Debug\net6.0-windows\PacmanPRNG.csproj.CoreCompileInputs.cache
+c:\Users\nicol\Desktop\Universidad\Modelación y Simulación de sistemas\Reto 2\obj\Debug\net6.0-windows\PacmanPRNG.dll
+c:\Users\nicol\Desktop\Universidad\Modelación y Simulación de sistemas\Reto 2\obj\Debug\net6.0-windows\refint\PacmanPRNG.dll
+c:\Users\nicol\Desktop\Universidad\Modelación y Simulación de sistemas\Reto 2\obj\Debug\net6.0-windows\PacmanPRNG.pdb
+c:\Users\nicol\Desktop\Universidad\Modelación y Simulación de sistemas\Reto 2\obj\Debug\net6.0-windows\PacmanPRNG.genruntimeconfig.cache
+c:\Users\nicol\Desktop\Universidad\Modelación y Simulación de sistemas\Reto 2\obj\Debug\net6.0-windows\ref\PacmanPRNG.dll
